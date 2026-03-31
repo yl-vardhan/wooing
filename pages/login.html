@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wooing | Login</title>
+  <link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="page fade-in">
+    <div class="login-container">
+      <span class="pill">Students Only</span>
+      <h1 class="brand-mark" data-text="Wooing">Wooing</h1>
+      <p class="tagline">Meet your mate here.</p>
+      <p class="helper-text">Use your campus username and password to continue.</p>
+
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="College username">
+
+        <div class="password-box">
+          <input type="password" id="password" placeholder="Password">
+          <span class="toggle" onclick="togglePassword()">Show</span>
+        </div>
+
+        <button type="submit">Login</button>
+        <p id="errorMsg" class="error"></p>
+      </form>
+
+      <p class="signup">
+        New on campus? <a href="signup.html">Create account</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="../assets/js/login.js"></script>
+</body>
+</html>

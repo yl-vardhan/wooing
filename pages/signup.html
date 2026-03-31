@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wooing | Signup</title>
+  <link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="page page-signup">
+    <div class="login-container signup-container">
+      <span class="pill">Student Verification</span>
+      <h1 class="brand-mark" data-text="Wooing">Wooing</h1>
+      <p class="tagline">Meet your mate here.</p>
+      <p class="helper-text">Create your student profile using your campus details.</p>
+
+      <form id="signupForm">
+        <div class="form-grid">
+          <input type="text" id="fullName" placeholder="Full name">
+          <input type="text" id="newUsername" placeholder="College username">
+          <input type="email" id="collegeEmail" placeholder="College email">
+          <input type="number" id="age" min="18" max="30" placeholder="Age">
+
+          <select id="department">
+            <option value="">Select department</option>
+            <option value="CSE">CSE</option>
+            <option value="EEE">EEE</option>
+            <option value="ECE">ECE</option>
+            <option value="MECH">MECH</option>
+            <option value="CIVIL">CIVIL</option>
+          </select>
+
+          <select id="year">
+            <option value="">Select year</option>
+            <option value="1st Year">1st Year</option>
+            <option value="2nd Year">2nd Year</option>
+            <option value="3rd Year">3rd Year</option>
+            <option value="4th Year">4th Year</option>
+            <option value="PG">PG</option>
+          </select>
+
+          <input type="text" id="favoriteSpot" placeholder="Favorite campus spot">
+
+          <select id="lookingFor">
+            <option value="">Looking for</option>
+            <option value="Coffee dates">Coffee dates</option>
+            <option value="Study partner">Study partner</option>
+            <option value="Something serious">Something serious</option>
+            <option value="Just vibing">Just vibing</option>
+          </select>
+        </div>
+
+        <input type="text" id="interests" placeholder="Interests, separated by commas">
+        <textarea id="bio" rows="4" placeholder="Short bio"></textarea>
+        <input type="password" id="newPassword" placeholder="Password">
+        <input type="password" id="confirmPassword" placeholder="Confirm password">
+
+        <button type="submit">Create Student Account</button>
+        <p id="signupError" class="error"></p>
+      </form>
+
+      <p class="signup">
+        Already have an account? <a href="login.html">Log in</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="../assets/js/signup.js"></script>
+</body>
+</html>

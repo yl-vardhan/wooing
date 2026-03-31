@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wooing</title>
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+  <header>
+    <h1 class="brand-mark" data-text="Wooing">Wooing</h1>
+    <p>Welcome, <span id="welcomeUser">Campus Guest</span> | Campus dating made simple</p>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main class="container">
+    <section class="hero-panel">
+      <p class="eyebrow">For College Students Only</p>
+      <h2 class="title">Campus Matches</h2>
+      <p class="subtitle">Meet students from your college, filter by department or year, and find the people everyone on campus is talking about.</p>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <strong id="profileCount">0</strong>
+          <span>student profiles</span>
+        </article>
+        <article class="stat-card">
+          <strong id="departmentCount">0</strong>
+          <span>departments active</span>
+        </article>
+        <article class="stat-card">
+          <strong id="topScore">0</strong>
+          <span>highest campus score</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="filters-panel">
+      <div class="filters-head">
+        <div>
+          <h3>Find your circle</h3>
+          <p id="modeNote">Students only. Use the filters to narrow your vibe.</p>
+        </div>
+        <button class="ghost-button" id="clearFiltersBtn" type="button">Clear Filters</button>
+      </div>
+
+      <div class="filters-grid">
+        <label class="field">
+          <span>Search</span>
+          <input id="searchInput" type="text" placeholder="Name, department, interests">
+        </label>
+
+        <label class="field">
+          <span>Department</span>
+          <select id="departmentFilter">
+            <option value="">All departments</option>
+            <option value="EEE">EEE</option>
+            <option value="ECE">ECE</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="CSE">CSE</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Year</span>
+          <select id="yearFilter">
+            <option value="all">All years</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="profiles-section">
+      <div class="section-head">
+        <div>
+          <h3>Students around campus</h3>
+          <p id="resultsLabel">Showing 0 profiles</p>
+        </div>
+      </div>
+      <div class="profiles" id="profiles"></div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Wooing | College Dating Website Project
+  </footer>
+
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
